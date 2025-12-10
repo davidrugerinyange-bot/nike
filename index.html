@@ -1,0 +1,169 @@
+# nike
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike Mini Website</title>
+    <style>
+        /* --------- GENERAL STYLING ---------- */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+            transition: 0.3s;
+        }
+        header {
+            background: #000;
+            padding: 15px;
+            color: white;
+            text-align: center;
+        }
+
+        /* --------- NAVIGATION BAR ---------- */
+        nav {
+            background: #111;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ff0000;
+        }
+
+        /* --------- MAIN SECTION ---------- */
+        .container {
+            padding: 30px;
+            text-align: center;
+        }
+        .product-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .product-gallery img {
+            width: 250px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+        .product-gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* --------- THEME BUTTON ---------- */
+        .theme-btn {
+            padding: 10px 20px;
+            background: #111;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .theme-btn:hover {
+            background: #444;
+        }
+
+        /* --------- CONTACT FORM ---------- */
+        form {
+            margin-top: 30px;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: left;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+        }
+        button {
+            padding: 10px 20px;
+            background: #e60000;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #b30000;
+        }
+
+        /* --------- FOOTER ---------- */
+        footer {
+            background: #000;
+            padding: 20px;
+            color: white;
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        /* --------- DARK THEME ---------- */
+        .dark {
+            background: #111;
+            color: white;
+        }
+        .dark nav {
+            background: #222;
+        }
+        .dark footer {
+            background: #222;
+        }
+        .dark .theme-btn {
+            background: white;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Nike Official Store</h1>
+        <p>Just Do It.</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container" id="home">
+        <h2>Featured Nike Products</h2>
+
+        <!-- THEME SWITCH -->
+        <button class="theme-btn" onclick="toggleTheme()">Switch Theme</button>
+
+        <!-- PRODUCT IMAGES -->
+        <div class="product-gallery">
+            <img src="https://i.imgur.com/8RKXAIV.jpeg" alt="Nike Shoes">
+            <img src="https://i.imgur.com/oaJ0Vgb.jpeg" alt="Nike Hoodie">
+            <img src="https://i.imgur.com/8nCiGJm.jpeg" alt="Nike Air Max">
+        </div>
+
+        <br><br>
+        <button onclick="changeText()" style="background:black;color:white;">Click Me</button>
+        <p id="message">Welcome to the Nike Store!</p>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <div class="container" id="about">
+        <h2>About Nike</h2>
+        <p>Nike is a world leader in sports footwear, apparel, and equipment. Our mission is to bring inspiration and innovation to every athlete in the world.</p>
+    </div>
+
+    <!-- CONTACT SECTION -
